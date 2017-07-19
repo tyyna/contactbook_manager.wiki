@@ -1,4 +1,4 @@
-#ContactBook
+#ContactBook#
 
 This a project for **PB138** subject at Faculty of Informatics, Masaryk University.
 
